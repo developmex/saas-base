@@ -1,0 +1,13 @@
+<div class="stats-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem;">
+    <div style="background: #f1f5f9; padding: 1rem; border-radius: 0.5rem; text-align: center;">
+        <span style="display: block; font-size: 0.875rem; color: var(--secondary-color);">Último Acceso</span>
+        <strong style="font-size: 1.125rem;">{{ user.last_login|date:"d M Y, H:i" }}</strong>
+    </div>
+    <div style="background: #f1f5f9; padding: 1rem; border-radius: 0.5rem; text-align: center;">
+        <span style="display: block; font-size: 0.875rem; color: var(--secondary-color);">Fecha Registro</span>
+        <strong style="font-size: 1.125rem;">{{ user.date_joined|date:"d M Y" }}</strong>
+    </div>
+</div>
+<p class="mt-4" style="font-style: italic; color: var(--secondary-color); font-size: 0.875rem;">
+    Datos cargados vía HTMX para asegurar alto rendimiento.
+</p>

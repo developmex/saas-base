@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard - SaaS Base{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1>Dashboard de Administrador</h1>
+    <p>Bienvenido, {{ user.username }}. Tienes acceso total al sistema.</p>
+    
+    <div class="grid mt-4" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+        <div class="auth-card" style="margin: 0;">
+            <h3>Usuarios</h3>
+            <p>Gestionar cuentas activos.</p>
+        </div>
+        <div class="auth-card" style="margin: 0;">
+            <h3>Configuración</h3>
+            <p>Ajustes globales del SaaS.</p>
+        </div>
+        <div class="auth-card" style="margin: 0;">
+            <h3>Logs</h3>
+            <p>Auditoría del sistema.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Registro - SaaS Base{% endblock %}
+
+{% block content %}
+<div class="auth-card">
+    <h2>Crear Cuenta</h2>
+    <form method="post">
+        {% csrf_token %}
+        {% for field in form %}
+            <div class="form-group">
+                <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+                {{ field }}
+                {% if field.errors %}
+                    <div class="alert alert-error">
+                        {{ field.errors }}
+                    </div>
+                {% endif %}
+            </div>
+        {% endfor %}
+        <button type="submit" class="btn-primary" style="width: 100%;">Registrarse</button>
+    </form>
+    <p class="mt-4 text-center">
+        ¿Ya tienes cuenta? <a href="{% url 'login' %}">Inicia sesión</a>
+    </p>
+</div>
+{% endblock %}

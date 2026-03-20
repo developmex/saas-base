@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Staff Dashboard - SaaS Base{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1>Panel de Operaciones (Staff)</h1>
+    <p>Bienvenido, {{ user.username }}. Tienes permisos para gestionar contenido y revisar actividad.</p>
+    
+    <div class="grid mt-4" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+        <div class="auth-card" style="margin: 0;">
+            <h3>Gestión de Contenido</h3>
+            <p>Revisar y publicar nuevos reportes.</p>
+        </div>
+        <div class="auth-card" style="margin: 0;">
+            <h3>Soporte</h3>
+            <p>Atender tickets de usuarios.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
